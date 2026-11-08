@@ -1,6 +1,6 @@
 # WeaveMusicMCP
 
-> 让大语言模型直接创作**可编辑**的音乐。无需音乐生成模型，无需 DAW，无需联网，直接输出分轨 MIDI 和 WAV 音频。
+> 让 LLM 直接织出**可编辑**的音乐。无需音乐生成模型，无需 DAW，无需联网，直接输出分轨 MIDI 和 WAV 音频。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)](https://dotnet.microsoft.com/)
