@@ -176,7 +176,7 @@ GeneralUser GS 约 30MB，是体积与音质的完美平衡点。如果你有更
 需要 [.NET 10 SDK](https://dotnet.microsoft.com/download)。
 
 ```bash
-git clone https://github.com/你的用户名/WeaveMusicMCP.git
+git clone https://github.com/Xcodeeee/WeaveMusicMCP.git
 cd WeaveMusicMCP
 
 # 发布为单文件（以 macOS Apple Silicon 为例）
