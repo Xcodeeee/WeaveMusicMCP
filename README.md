@@ -195,9 +195,9 @@ dotnet publish WeaveMusicMCP -c Release -r osx-arm64 \
 
 ## 许可证
 
-本项目采用 [Apache License 2.0](LICENSE) 发布。
+本项目采用 [MIT License](LICENSE) 发布。
 
-内置音色库 GeneralUser GS 由 Stephen Christian Collins 创作，遵循其[官方许可](https://schristiancollins.com/generaluser.php)（GeneralUser GS License v2.0），允许免费商用及在软件项目中自由使用。
+内置音色库 GeneralUser GS 由 Stephen Christian Collins 创作，遵循其[官方许可](https://schristiancollins.com/generaluser.php)，允许免费商用。该音色库的许可与本项目的 MIT 许可相互独立。
 
 ---
 
