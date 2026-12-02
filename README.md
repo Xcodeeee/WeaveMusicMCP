@@ -6,6 +6,8 @@
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?logo=dotnet)](https://dotnet.microsoft.com/)
 [![MCP](https://img.shields.io/badge/MCP-Compatible-4A90E2)](https://modelcontextprotocol.io/)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)]()
+[![npm version](https://img.shields.io/npm/v/weavemusic-mcp.svg)](https://www.npmjs.com/package/weavemusic-mcp)
+[![npm downloads](https://img.shields.io/npm/dm/weavemusic-mcp.svg)](https://www.npmjs.com/package/weavemusic-mcp)
 
 ---
 
@@ -31,13 +33,14 @@ WeaveMusicMCP 是一个 **Model Context Protocol (MCP) 服务器**。当你把�
 
 ## 接入 AI 客户端
 
-WeaveMusicMCP 是一个基于 stdio 的 MCP 服务器，由你的 AI 客户端在后台启动。接入方式有两种，选一种即可。
+WeaveMusicMCP 已发布到 npm（包名 `weavemusic-mcp`），**覆盖 Windows / macOS / Linux 全平台**。只要安装 [Node.js 18+](https://nodejs.org/)，用 `npx` 即可直接启动，无需下载文件、无需编译。也可使用源码构建的可执行文件，详见下方「从源码构建」。
 
-### 方式一：编辑配置文件
+配置有两种方式，任选其一。
 
-如果你习惯直接改 JSON，请在你的客户端配置中添加：
+### 方式一：JSON 配置文件
 
-**使用 npx（推荐，不需要手动下载任何文件，AI 客户端会自动从 npm 拉取）：**
+**使用 npx（推荐）：**
+
 ```json
 {
   "mcpServers": {
@@ -49,7 +52,8 @@ WeaveMusicMCP 是一个基于 stdio 的 MCP 服务器，由你的 AI 客户端�
 }
 ```
 
-**使用你自己从源码构建的可执行文件：**
+**使用源码构建的可执行文件：**
+
 ```json
 {
   "mcpServers": {
@@ -61,19 +65,27 @@ WeaveMusicMCP 是一个基于 stdio 的 MCP 服务器，由你的 AI 客户端�
 }
 ```
 
-### 方式二：图形界面配置
+### 方式二：图形界面表单
 
-如果你使用的客户端支持表单（如 Cursor 的 MCP 设置），按如下填写：
+**使用 npx（推荐）：**
 
 | 字段 | 填什么 |
 | :--- | :--- |
 | **Name** | `weavemusic` |
-| **Type / Transport** | 选 `stdio` (或 `command`) |
+| **Type / Transport** | `stdio` |
 | **Command** | `npx` |
 | **Arguments** | `-y weavemusic-mcp` |
 | **Environment Variables** | 留空 |
 
-*(注：npx 方式需要你的电脑上安装了 [Node.js 18+](https://nodejs.org/))*
+**使用源码构建的可执行文件：**
+
+| 字段 | 填什么 |
+| :--- | :--- |
+| **Name** | `weavemusic` |
+| **Type / Transport** | `stdio` |
+| **Command** | `/绝对路径/publish/WeaveMusicMCP` |
+| **Arguments** | 留空 |
+| **Environment Variables** | 留空 |
 
 ---
 
